@@ -1,5 +1,8 @@
 # Сайт-портфолио · Backend
 
+**Опубликован:** https://xpolyfishi.github.io/
+**Репозиторий:** https://github.com/Xpolyfishi/Xpolyfishi.github.io
+
 Одностраничный адаптивный сайт-портфолио для junior backend-разработчика.
 Свёрстан на чистом HTML, CSS и JavaScript — без сборщиков, фреймворков и
 внешних библиотек, поэтому открывается офлайн и легко публикуется.
@@ -13,10 +16,7 @@ portfolio/
 ├── script.js         # меню, подсветка разделов, копирование email
 ├── favicon.svg       # иконка сайта
 ├── PROMPTS.md        # промпты: первый и две итерации доработки
-├── README.md
-└── screenshots/
-    ├── desktop.png   # 1440 px, вся страница
-    └── mobile.png    # 390 px, вся страница
+└── README.md
 ```
 
 ## Как открыть
@@ -41,14 +41,15 @@ python -m http.server 8000
 | Заголовок вкладки | `<title>` и `meta description` | `Ray — Backend-разработчик` |
 | Email | блок контактов: ссылка `mailto:`, текст и `data-copy` у кнопки | `you@example.com` |
 | Telegram | ссылка и подпись в контактах | `https://t.me/username`, `@username` |
-| GitHub | ссылка в контактах и ссылки проектов | `github.com/username/...` |
+| GitHub | ссылка в контактах | `github.com/Xpolyfishi` |
 | Вакансия-ориентир | блок `#goal` | вакансия hh.kz №139319167 (ТОО «Фромтек») |
 | Навыки и оценки | блок `#skills` | уровни `--level: 1–5` |
 | Проекты | блок `#projects` | 2 реальных проекта + этот сайт |
 | О себе | блок `#about` | текст-заготовка |
 
-Ссылки на проекты (`telegram-shop-bot`, `vpn-manager`, `portfolio`) — заглушки:
-замените `username` на свой ник и проверьте, что репозитории публичные.
+Ссылка «Код на GitHub» есть только у этого сайта — она ведёт в репозиторий
+`Xpolyfishi/Xpolyfishi.github.io`. У бота и VPN-менеджера ссылки убраны,
+пока их репозитории не опубликованы.
 
 > Важно: на сайте нет телефонов и других личных данных — только псевдоним,
 > учебные проекты и открытые контакты. Перед публикацией проверьте каждое
@@ -59,12 +60,12 @@ python -m http.server 8000
 
 **GitHub Pages**
 
-1. Создайте публичный репозиторий, например `portfolio`.
+1. Создайте публичный репозиторий с именем `<username>.github.io`.
 2. Загрузите файлы из этой папки в корень репозитория.
 3. `Settings → Pages → Build and deployment → Deploy from a branch`.
 4. Выберите ветку `main` и папку `/ (root)`, сохраните.
 5. Через 1–2 минуты сайт будет доступен по адресу
-   `https://<username>.github.io/portfolio/`.
+   `https://<username>.github.io/`.
 
 **Netlify Drop** — перетащите папку `portfolio` на `app.netlify.com/drop`,
 ссылка появится сразу.
@@ -82,4 +83,3 @@ python -m http.server 8000
 ## Итерации
 
 Промпты и пояснения к итерациям доработки — в `PROMPTS.md`.
-Скриншоты итоговой версии — в `screenshots/`.
