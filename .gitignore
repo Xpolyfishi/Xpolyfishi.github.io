@@ -1,0 +1,18 @@
+# ОС и проводник
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Временные файлы и логи
+*.log
+tmp/
+*.tmp
+
+# Зависимости (на случай, если появится сборка)
+node_modules/

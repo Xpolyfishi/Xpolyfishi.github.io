@@ -715,6 +715,9 @@ button {
   background: conic-gradient(var(--accent) calc(var(--value) * 1%), rgba(148, 163, 184, 0.14) 0);
 }
 
+/* Значение кольца задаётся классом, а не inline-стилем: этого требует CSP. */
+.match-65 { --value: 65; }
+
 .match-ring::before {
   content: "";
   position: absolute;
@@ -1014,6 +1017,7 @@ button {
 }
 
 .skill-fill {
+  --level: 0;
   display: block;
   height: 100%;
   width: calc(var(--level) / 5 * 100%);
@@ -1023,6 +1027,13 @@ button {
   transform-origin: left center;
   transition: transform 1s var(--ease);
 }
+
+/* Уровни навыков — классами, без inline-стилей (CSP: style-src 'self'). */
+.level-1 { --level: 1; }
+.level-2 { --level: 2; }
+.level-3 { --level: 3; }
+.level-4 { --level: 4; }
+.level-5 { --level: 5; }
 
 .skill-fill.is-visible {
   transform: scaleX(1);
