@@ -1312,6 +1312,16 @@ button {
   color: var(--muted);
 }
 
+.footer-code {
+  font-weight: 600;
+  color: var(--accent, #3ddc97);
+}
+
+.footer-code:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .footer-note {
   font-family: var(--font-mono);
   font-size: 0.72rem;
